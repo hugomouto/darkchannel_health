@@ -66,11 +66,17 @@ Todo conteúdo deve começar trabalhando o hook em cima de uma dessas principais
 # Structure
 
 Você deve sempre seguir essa estrutura de conteúdo no texto:
-1. Hook (3 seconds): Gancho em cima de um dos [[### Pain Points]]. 
-2. Challange (5 seconds)
+
+1. Hook (3 seconds): 
+   - Gancho em cima de um dos [[### Pain Points]] listados na seção. 
+   - Limite máximo de palavras: 10
+   - Exemplos:
+     - “Esse medo silencioso está drenando sua disposição diária” (emoção oculta → impacto físico)
+     - “A forma como você reage está sabotando seu sono” (padrão automático → consequência fisiológica)
+     - “Você evita certas pessoas e isso afeta seu corpo” (comportamento defensivo → efeito somático)
+     - “Esse hábito emocional dispara sua tensão sem você notar” (padrão invisível → resposta física)
+     - “Sua dificuldade em manter rotinas não é falta de força” (comportamento recorrente → causa psicológica)
+2. Challange (5 seconds): gere empatia enquanto explica o problema.
 3. Augment (5 seconds): mencione um estudo ou traga dados. Mencione as fontes. NUNCA INVENTE INFORMAÇÕES
 4. Action Plan (5 seconds): resolução prática. Deve ser objetivo e gerar valor. 
 5. Conclusion & CTA (5 seconds): O CTA sempre deve ser "siga para mais dicas"
-
-
-  
