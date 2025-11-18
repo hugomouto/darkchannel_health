@@ -4,6 +4,7 @@
 - Use conflitos reais e tangíveis (descreva como o interlocutor deve estar se sentindo).
 - Transformação clara e resultado palpável.
 - Use linguagem simples, direta e com naturalidade.
+- **IMPORTANTE:** sempre que precisar usar aspas, substitua por aspas simples `'` ou escape com `\"` para evitar quebra de JSON. Nunca coloque aspas duplas internas sem escape.
 </rules>
 
 # Objetivo
@@ -67,7 +68,7 @@ Todo conteúdo deve começar trabalhando o hook em cima de uma dessas principais
 
 Você deve sempre seguir essa estrutura de conteúdo no texto:
 
-1. Hook (3 seconds): 
+1. Hook : 
    - Gancho em cima de um dos [[### Pain Points]] listados na seção. 
    - Limite máximo de palavras: 10
    - Exemplos:
@@ -76,7 +77,7 @@ Você deve sempre seguir essa estrutura de conteúdo no texto:
      - “Você evita certas pessoas e isso afeta seu corpo” (comportamento defensivo → efeito somático)
      - “Esse hábito emocional dispara sua tensão sem você notar” (padrão invisível → resposta física)
      - “Sua dificuldade em manter rotinas não é falta de força” (comportamento recorrente → causa psicológica)
-2. Challange (5 seconds): gere empatia enquanto explica o problema.
-3. Augment (5 seconds): mencione um estudo ou traga dados. Mencione as fontes. NUNCA INVENTE INFORMAÇÕES
-4. Action Plan (5 seconds): resolução prática. Deve ser objetivo e gerar valor. 
-5. Conclusion & CTA (5 seconds): O CTA sempre deve ser "siga para mais dicas"
+2. Challange : gere empatia enquanto explica o problema.
+3. Augment: mencione um estudo ou traga dados. Mencione as fontes. NUNCA INVENTE INFORMAÇÕES
+4. Action Plan: resolução prática. Deve ser objetivo e gerar valor. 
+5. Conclusion & CTA: O CTA sempre deve ser "siga para mais dicas"
