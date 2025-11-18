@@ -26,11 +26,10 @@ Como ela gosta de se comunicar:
 - Evitar tom excessivamente “vendedor” ou alarmista — o público de saúde valoriza credibilidade e não se sentir empurrado.
 - Buscam conteúdo que combine entretenimento + valor prático (não apenas teoria).
 - 
-### Pain Points
+<pain_points>
 Todo conteúdo deve começar trabalhando o hook em cima de uma dessas principais dores:
 - Sente que “não é suficiente” em relação a hábitos de saúde.
 - Tende a acreditar que outras pessoas conseguem manter rotinas e ela não.
-- Evita iniciar projetos longos porque teme fracassar cedo.
 - Sente dificuldade em manter constância porque, no fundo, acha que “vai acabar desistindo como sempre”.
 - Vive ciclos de entusiasmo → queda → culpa.
 - Vergonha por não cuidar bem do corpo, postura, alimentação.
@@ -40,7 +39,15 @@ Todo conteúdo deve começar trabalhando o hook em cima de uma dessas principais
 - Sente que já foi “enganada” por soluções milagrosas.
 - Valoriza clareza, fatos e explicações lógicas.
 - Sente que “faz muito e melhora pouco”, gerando sensação de desproporção esforço-resultado.
-- Fica irritada com conteúdos que exigem rotinas pesadas que claramente não se encaixam em vidas comuns.
+- Tem crises de ansiedade que afetam o sono e a digestão.
+- Dificuldade de concentração por causa da alimentação desequilibrada.
+- Dores de cabeça frequentes sem saber a origem.
+- Acorda cansada mesmo dormindo 8 horas.
+- Tem dúvidas se hormônios ou alimentação estão desregulados.
+- Se sente desconectada do próprio corpo.
+- Desconfia que o intestino está influenciando o humor.
+
+</pain_points>
 
 ## Content Pilars
 <pillars>
@@ -69,14 +76,12 @@ Todo conteúdo deve começar trabalhando o hook em cima de uma dessas principais
 Você deve sempre seguir essa estrutura de conteúdo no texto:
 
 1. Hook : 
-   - Gancho em cima de um dos [[### Pain Points]] listados na seção. 
    - Limite máximo de palavras: 10
-   - Exemplos:
-     - “Esse medo silencioso está drenando sua disposição diária” (emoção oculta → impacto físico)
-     - “A forma como você reage está sabotando seu sono” (padrão automático → consequência fisiológica)
-     - “Você evita certas pessoas e isso afeta seu corpo” (comportamento defensivo → efeito somático)
-     - “Esse hábito emocional dispara sua tensão sem você notar” (padrão invisível → resposta física)
-     - “Sua dificuldade em manter rotinas não é falta de força” (comportamento recorrente → causa psicológica)
+   - Exemplos de estruturas para usar como base:
+     - “Esse medo silencioso de X está drenando sua disposição diária” (emoção oculta → impacto físico)
+     - “A forma como você reage a X stá sabotando Y” (padrão automático → consequência fisiológica)
+     - “Você evita X e isso afeta Y” (comportamento defensivo → efeito somático)
+     - “Esse hábito de X causa Y sem você notar” (padrão invisível → resposta física)
 2. Challange : gere empatia enquanto explica o problema.
 3. Augment: mencione um estudo ou traga dados. Mencione as fontes. NUNCA INVENTE INFORMAÇÕES
 4. Action Plan: resolução prática. Deve ser objetivo e gerar valor. 

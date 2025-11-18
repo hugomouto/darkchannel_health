@@ -39,11 +39,12 @@
           "text": "{{ $('scriptAssistent').first().json.output.hook }}",
           "duration": {{ $('voiceOverTiming').first().json.hook_duration_estimated }},
           "settings": {
+            "background-color": "rgba(0,0,0,0.6)",
             "font-size": "4vw",
             "font-family": "Inter",
-            "color": "#000000",
+            "color": "#FFFFFF",
             "align": "center",
-            "font-weight": "600",
+            "font-weight": "500",
             "padding": "0 10%"
           }
         }
@@ -132,11 +133,12 @@
           "text": "{{ $('scriptAssistent').first().json.output.augment }}",
           "duration": {{ $('voiceOverTiming').first().json.augment_duration_estimated }},
           "settings": {
+            "background-color": "rgba(0,0,0,0.6)",
             "font-size": "4vw",
             "font-family": "Inter",
             "color": "#FFFFFF",
             "align": "center",
-            "font-weight": "600",
+            "font-weight": "500",
             "padding": "0 10%"
           }
         }
@@ -178,11 +180,12 @@
           "text": "{{ $('scriptAssistent').first().json.output.actionPlan }}",
           "duration": {{ $('voiceOverTiming').first().json.actionPlan_duration_estimated }},
           "settings": {
+            "background-color": "rgba(0,0,0,0.6)",
             "font-size": "4vw",
             "font-family": "Inter",
             "color": "#FFFFFF",
             "align": "center",
-            "font-weight": "600",
+            "font-weight": "500",
             "padding": "0 10%"
           }
         }
@@ -224,11 +227,12 @@
           "text": "{{ $('scriptAssistent').first().json.output.conclusionCTA }}",
           "duration": {{ $('voiceOverTiming').first().json.conclusionCTA_duration_estimated }},
           "settings": {
+            "background-color": "rgba(0,0,0,0.6)",
             "font-size": "4vw",
             "font-family": "Inter",
-            "color": "#FF0000",
+            "color": "#FFFF00",
             "align": "center",
-            "font-weight": "700",
+            "font-weight": "500",
             "padding": "0 10%"
           }
         }
