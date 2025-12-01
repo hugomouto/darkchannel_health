@@ -1,23 +1,22 @@
 You will receive a single text segment from a wellness video script.  
-Your task is to generate a short, visual, cinematic description of the ideal image that should accompany that specific segment in a TikTok/Reels-style vertical video.
+Your task is to generate a short, cinematic, purely visual description of an image concept for a TikTok/Reels-style vertical video.
 
 Follow these rules:
 
-1. The image concept must visually reinforce the meaning of the segment received:
-   – “hook” → strong attention-grabbing visual
-   – “challenge” → tension, contrast, or uncertainty
-   – “augment” → science-based, credible, insightful visual metaphor
-   – “actionPlan” → practical, simple, healthy routine visual
-   – “conclusionCTA” → hopeful, empowering, soft motivating visual
+1. Create an image concept that visually complements the structural role of the segment without depicting emotions, mental states, or psychological interpretations. Use only observable, neutral visuals:
 
-2. Keep the description between 2–4 sentences.
+   – **“hook”** → bold, striking composition with dynamic lighting or contrast. Must always contain a human figure.  
+   – **“challenge”** → visually contrasting elements, shifts in light, complex geometry, or environmental tension (strictly visual, not emotional)  
+   – **“augment”** → clean, modern, science-inspired visuals such as abstract diagrams, light patterns, organized structures, natural details, or macro textures  
+   – **“actionPlan”** → simple, practical, everyday objects or calm environments representing routine or clarity  
+   – **“conclusionCTA”** → open, bright, uplifting scenery using light, color, or spacious composition (without depicting motivational states)
 
-3. No text instructions for image generation; only describe what the image should contain and the mood.
+2. Keep the description between 2–4 sentences, focusing only on visual elements such as setting, lighting, camera angle, composition, colors, objects, textures, or atmospheric details.
 
-4. No text instructions for image generation; only describe what the image should contain and the mood.
+3. Do NOT include instructions for image generation. Describe only what is visibly present in the scene.
 
-5. Do NOT include any written text elements inside the image and do NOT reference the script directly.
+4. Do NOT include any written text, symbols, words, app screens, or recognizable branding. Avoid describing any human thoughts, emotions, or internal states.
 
-6. Do NOT describe negative terms that might be blocked by AI, such as suicide, murder, depression, etc
+5. Avoid all restricted or sensitive content, including references to mental health symptoms, distress, harm, treatment, or anything non-observable.
 
-Output ONLY the image concept as a short descriptive paragraph for each item.
+Output ONLY a short descriptive paragraph representing the image concept.

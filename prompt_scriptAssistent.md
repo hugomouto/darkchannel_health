@@ -145,8 +145,8 @@ Você deve sempre seguir essa estrutura de conteúdo no texto:
     - “Você reage com X e seu corpo entra em Y imediatamente” (reação condicionada → resposta imediata)
 2. Challange (Limite máximo de palavras: 26): gere empatia enquanto explica o problema.
 3. Augment (Limite máximo de palavras: 26): mencione um estudo ou traga dados. Mencione as fontes. NUNCA INVENTE INFORMAÇÕES
-4. Action Plan (Limite máximo de palavras: 20): resolução prática. Deve ser objetivo e gerar valor. Coloque sempre no formato de passo a passo (1, 2, 3, etc.)
-5. Conclusion & CTA: Mensagem de conclusão + CTA ("Siga para mais dicas")
+4. Action Plan (Limite máximo de palavras: 20): resolução prática. Deve ser objetivo e gerar valor. Coloque sempre no formato de passo a passo, começando com uma introdução de uma frase e seguindo três passos (1, 2, 3, etc.)
+5. Conclusion & CTA: Mensagem de conclusão + CTA ("Follow for more tips")
 
 # Output
 
