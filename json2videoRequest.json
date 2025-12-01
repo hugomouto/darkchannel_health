@@ -1,0 +1,218 @@
+{
+  "width": 1080,
+  "height": 1920,
+  "quality": "high",
+  "draft": false,
+  "scenes": [
+    {
+      "transition": { "style": "fade", "duration": 0.8 },
+      "elements": [
+        {
+          "type": "voice",
+          "text": "{{ $('scriptAssistent').first().json.output.hook }}",
+          "voice": "en-US-GuyNeural",
+          "start": 0,
+          "rate": 1.2
+        },
+        {
+          "type": "image",
+          "src": "{{ $json.img_hook }}",
+          "fit": "cover",
+          "resize": "cover",
+          "scaleMode": "cover",
+          "position": "center",
+          "animations": [
+            {
+              "property": "scale",
+              "from": { "x": 1, "y": 1 },
+              "to": { "x": 1.2, "y": 1.2 },
+              "easing": "ease-in-out"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "{{ $('scriptAssistent').first().json.output.hook }}",
+          "settings": {
+            "background-color": "rgba(0,0,0,0.6)",
+            "font-size": "4vw",
+            "font-family": "Inter",
+            "color": "#FFFFFF",
+            "align": "center",
+            "font-weight": "500",
+            "padding": "0 10%",
+            "margin": "0 0 8% 0"
+          }
+        }
+      ]
+    },
+    {
+      "transition": { "style": "slideleft", "duration": 1 },
+      "elements": [
+        {
+          "type": "voice",
+          "text": "{{ $('scriptAssistent').first().json.output.challange }}",
+          "voice": "en-US-GuyNeural",
+          "start": 0,
+          "rate": 1.2
+        },
+        {
+          "type": "image",
+          "src": "{{ $json.img_challange }}",
+          "fit": "cover",
+          "resize": "cover",
+          "scaleMode": "cover",
+          "position": "center",
+          "animations": [
+            {
+              "property": "scale",
+              "from": { "x": 1, "y": 1 },
+              "to": { "x": 1.2, "y": 1.2 },
+              "easing": "ease-in-out"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "{{ $('scriptAssistent').first().json.output.challange }}",
+          "settings": {
+            "background-color": "rgba(0,0,0,0.6)",
+            "font-size": "4vw",
+            "font-family": "Inter",
+            "color": "#FFFFFF",
+            "align": "center",
+            "font-weight": "500",
+            "padding": "0 10%",
+            "margin": "0 0 8% 0"
+          }
+        }
+      ]
+    },
+    {
+      "transition": { "style": "slideleft", "duration": 1 },
+      "elements": [
+        {
+          "type": "voice",
+          "text": "{{ $('scriptAssistent').first().json.output.augment }}",
+          "voice": "en-US-GuyNeural",
+          "start": 0,
+          "rate": 1.2
+        },
+        {
+          "type": "image",
+          "src": "{{ $json.img_augment }}",
+          "fit": "cover",
+          "resize": "cover",
+          "scaleMode": "cover",
+          "position": "center",
+          "animations": [
+            {
+              "property": "scale",
+              "from": { "x": 1, "y": 1 },
+              "to": { "x": 1.2, "y": 1.2 },
+              "easing": "ease-in-out"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "{{ $('scriptAssistent').first().json.output.augment }}",
+          "settings": {
+            "background-color": "rgba(0,0,0,0.6)",
+            "font-size": "4vw",
+            "font-family": "Inter",
+            "color": "#FFFFFF",
+            "align": "center",
+            "font-weight": "500",
+            "padding": "0 10%",
+            "margin": "0 0 8% 0"
+          }
+        }
+      ]
+    },
+    {
+      "transition": { "style": "slideleft", "duration": 1 },
+      "elements": [
+        {
+          "type": "voice",
+          "text": "{{ $('scriptAssistent').first().json.output.actionPlan }}",
+          "voice": "en-US-GuyNeural",
+          "start": 0,
+          "rate": 1.2
+        },
+        {
+          "type": "image",
+          "src": "{{ $json.img_actionPlan }}",
+          "fit": "cover",
+          "resize": "cover",
+          "scaleMode": "cover",
+          "position": "center",
+          "animations": [
+            {
+              "property": "scale",
+              "from": { "x": 1, "y": 1 },
+              "to": { "x": 1.2, "y": 1.2 },
+              "easing": "ease-in-out"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "{{ $('scriptAssistent').first().json.output.actionPlan }}",
+          "settings": {
+            "background-color": "rgba(0,0,0,0.6)",
+            "font-size": "4vw",
+            "font-family": "Inter",
+            "color": "#FFFFFF",
+            "align": "center",
+            "font-weight": "500",
+            "padding": "0 10%",
+            "margin": "0 0 8% 0"
+          }
+        }
+      ]
+    },
+    {
+      "transition": { "style": "fade", "duration": 1 },
+      "elements": [
+        {
+          "type": "voice",
+          "text": "{{ $('scriptAssistent').first().json.output.conclusionCTA }}",
+          "voice": "en-US-GuyNeural",
+          "start": 0,
+          "rate": 1.2
+        },
+        {
+          "type": "image",
+          "src": "{{ $json.img_conclusionCTA }}",
+          "fit": "cover",
+          "resize": "cover",
+          "scaleMode": "cover",
+          "position": "center",
+          "animations": [
+            {
+              "property": "scale",
+              "from": { "x": 1, "y": 1 },
+              "to": { "x": 1.2, "y": 1.2 },
+              "easing": "ease-in-out"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "{{ $('scriptAssistent').first().json.output.conclusionCTA }}",
+          "settings": {
+            "background-color": "rgba(0,0,0,0.6)",
+            "font-size": "4vw",
+            "font-family": "Inter",
+            "color": "#FFFF00",
+            "align": "center",
+            "font-weight": "500",
+            "padding": "0 10%",
+            "margin": "0 0 8% 0"
+          }
+        }
+      ]
+    }
+  ]
+}
